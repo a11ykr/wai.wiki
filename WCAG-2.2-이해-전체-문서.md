@@ -1,8 +1,8 @@
-WCAG 2.2 이해 전체 문서
-요약
+# WCAG 2.2 이해 전체 문서
+## 요약
 이해 문서는 WCAG(웹 콘텐츠 접근성 지침)의 지침 및 성공 기준에 대한 자세한 설명을 제공한다. 이는 "규범적인" WCAG 표준의 일부가 아니라 정보를 제공한다. 자세한 내용은 [WCAG 이해 문서 소개](https://github.com/a11ykr/wai/wiki/understanding/about)를 참고하라.
 
-인식의 용이성
+## 인식의 용이성
 - [1.1 대체 텍스트](https://github.com/a11ykr/wai/wiki/understanding/text-alternatives)
 - [1.1.1 텍스트가 아닌 콘텐츠](https://github.com/a11ykr/wai/wiki/understanding/non-text-content)
 - [1.2 시간 기반 미디어](https://github.com/a11ykr/wai/wiki/understanding/time-based-media)
@@ -36,7 +36,7 @@ WCAG 2.2 이해 전체 문서
 - [1.4.11 텍스트 아닌 콘텐츠의 명도대비](https://github.com/a11ykr/wai/wiki/understanding/non-text-contrast)
 - [1.4.12 텍스트 간격](https://github.com/a11ykr/wai/wiki/understanding/text-spacing)
 - [1.4.13 마우스오버 혹은 키보드 초점을 받은 콘텐츠](https://github.com/a11ykr/wai/wiki/understanding/content-on-hover-or-focus)
-운용의 용이성
+## 운용의 용이성
 - [2.1 키보드 접근성](https://github.com/a11ykr/wai/wiki/understanding/keyboard-accessible)
 - [2.1.1 키보드](https://github.com/a11ykr/wai/wiki/understanding/keyboard)
 - [2.1.2 키보드 함정 방지](https://github.com/a11ykr/wai/wiki/understanding/no-keyboard-trap)
@@ -76,7 +76,7 @@ WCAG 2.2 이해 전체 문서
 - [2.5.6 동시 입력 메커니즘](https://github.com/a11ykr/wai/wiki/understanding/concurrent-input-mechanisms)
 - [2.5.7 끌기(Dragging) 동작](https://github.com/a11ykr/wai/wiki/understanding/dragging-movements)
 - [2.5.8 타겟 크기 (최소)](https://github.com/a11ykr/wai/wiki/understanding/target-size-minimum)
-이해의 용이성
+## 이해의 용이성
 - [3.1 가독성](https://github.com/a11ykr/wai/wiki/understanding/readable)
 - [3.1.1 페이지 언어 표시](https://github.com/a11ykr/wai/wiki/understanding/language-of-page)
 - [3.1.2 부분적인 언어 표시](https://github.com/a11ykr/wai/wiki/understanding/language-of-parts)
@@ -101,12 +101,12 @@ WCAG 2.2 이해 전체 문서
 - [3.3.7 중복 입력](https://github.com/a11ykr/wai/wiki/understanding/redundant-entry)
 - [3.3.8 접근 가능한 인증 (최소)](https://github.com/a11ykr/wai/wiki/understanding/accessible-authentication-minimum)
 - [3.3.9 접근 가능한 인증 (향상된)](https://github.com/a11ykr/wai/wiki/understanding/accessible-authentication-enhanced)
-견고성
+## 견고성
 - [4.1 호환성](https://github.com/a11ykr/wai/wiki/understanding/compatible)
 - [4.1.1 파싱 (무효화 및 삭제)](https://github.com/a11ykr/wai/wiki/understanding/parsing)
 - [4.1.2 이름, 역할, 값](https://github.com/a11ykr/wai/wiki/understanding/name-role-value)
 - [4.1.3 상태 메시지](https://github.com/a11ykr/wai/wiki/understanding/status-messages)
-기타 이해 문서
+## 기타 이해 문서
 - [WCAG 이해 소개](https://github.com/a11ykr/wai/wiki/understanding/intro)
 - [WCAG 성공 기준 기법 이해](https://github.com/a11ykr/wai/wiki/understanding/understanding-techniques)
 - [WCAG 성공 기준 검사 기준 이해](https://github.com/a11ykr/wai/wiki/understanding/understanding-act-rules)
